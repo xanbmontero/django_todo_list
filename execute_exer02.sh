@@ -1,0 +1,1 @@
+cat ~/Djangoenv/<djangoproject>/<configfolder>/urls.py ~/Djangoenv/<djangoproject>/todo_list/models.py ~/Djangoenv/<djangoproject>/todo_list/forms.py ~/Djangoenv/<djangoproject>/todo_list/views.py > output.txt
